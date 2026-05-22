@@ -1,0 +1,25 @@
+name: testing
+description: "Prototype bottle detection Flutter app using YOLO."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7 # Ensure this matches your local 'flutter --version'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ultralytics_yolo: ^0.2.0 # Latest is 0.2.0 as of early 2026
+  camera: ^0.12.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0 # Standard for modern projects
+
+flutter:
+  uses-material-design: true
+  # assets:
+  #   - assets/best_float32.tflite
+  #   - assets/labels.txt # Keep this if your model was NOT exported with metadata
